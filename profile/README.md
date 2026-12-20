@@ -27,12 +27,13 @@ that each one reads the files the others write.
 |---|---|---|---|---|---|---|
 | Python (reference) | [pyrecon](https://github.com/reconformat/pyrecon) | wall, meld | wall, meld | yes | dsres `.mat`, CSV in and out, wall to meld; `recon` command line | modernised, release in preparation |
 | Java | [jrecon](https://github.com/reconformat/jrecon) | wall, meld | wall, meld | yes | CSV, wall to meld | modernised, release in preparation |
-| C | [crecon](https://github.com/reconformat/crecon) | wall, meld | wall, meld | (via your I/O callbacks) | wall to meld; `recon-dump`, `recon-wall2meld` | 2.2 release in preparation |
+| C | [crecon](https://github.com/reconformat/crecon) | wall, meld | wall, meld | (via your I/O callbacks) | wall to meld; `recon-dump`, `recon-wall2meld` | [2.2.0 released](https://github.com/reconformat/crecon/releases/tag/v2.2.0) (GitHub release, vcpkg overlay port) |
 | TypeScript (browsers and Node) | [tsrecon](https://github.com/reconformat/tsrecon) | wall, meld | wall, meld | yes | wall to meld; [demo viewer](https://reconformat.github.io/tsrecon/) | release in preparation |
-| MATLAB and Simulink | [mrecon](https://github.com/reconformat/mrecon) | wall, meld | wall, meld | yes | `SimulationOutput`, `Dataset`, logged signals, `timeseries`, `timetable`, `.mat` files | in development |
-| GNU Octave | [mrecon](https://github.com/reconformat/mrecon) | wall, meld | wall, meld | yes | structs, matrices, `.mat` files | in development |
-| Julia | [ReconFormat.jl](https://github.com/reconformat/ReconFormat.jl) | wall, meld | wall, meld | yes | Tables.jl (DataFrames, CSV.jl, Arrow.jl, ...) both ways | in development |
-| Julia: SciML / ModelingToolkit and Dyad | [ReconFormat.jl](https://github.com/reconformat/ReconFormat.jl) | | | | solutions to recon with names, units and parameters, and back | in development |
+| MATLAB and Simulink | [mrecon](https://github.com/reconformat/mrecon) | wall, meld | wall, meld | yes | `SimulationOutput`, `Dataset`, logged signals, `timeseries`, `timetable`, `.mat` files | [1.0.0 released](https://github.com/reconformat/mrecon/releases/tag/v1.0.0) (toolbox `.mltbx`) |
+| GNU Octave | [mrecon](https://github.com/reconformat/mrecon) | wall, meld | wall, meld | yes | structs, matrices, `.mat` files | [1.0.0 released](https://github.com/reconformat/mrecon/releases/tag/v1.0.0) (Octave package) |
+| Julia | [ReconFormat.jl](https://github.com/reconformat/ReconFormat.jl) | wall, meld | wall, meld | yes | Tables.jl (DataFrames, CSV.jl, Arrow.jl, ...) both ways | 0.1.0 release in preparation ([docs](https://reconformat.github.io/ReconFormat.jl/)) |
+| Julia: SciML / ModelingToolkit and Dyad | [ReconFormat.jl](https://github.com/reconformat/ReconFormat.jl) | | | | solutions to recon with names, units and parameters, and back | 0.1.0 release in preparation |
+| C# / .NET (.NET Framework 4.8, .NET 8 and later; compatible with Aras Innovator) | [csrecon](https://github.com/reconformat/csrecon) | wall, meld | wall, meld | yes | wall to meld; `recon-dump`, `recon-write` | in development |
 
 All of them are MIT licensed. Their dependencies are small. MATLAB, Octave and TypeScript need
 nothing beyond the platform itself. Python, Java and Julia use a few common packages: msgpack in
